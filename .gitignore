@@ -1,0 +1,9 @@
+.env
+settings.json
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+*.egg-info/
+dist/
